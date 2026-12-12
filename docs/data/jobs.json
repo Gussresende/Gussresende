@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-10T23:05-03:00",
+ "updated_at": "2026-12-11T22:58-03:00",
  "city": "Mineiros - GO",
  "sources": [
   {
    "name": "LinkedIn",
    "url": "https://www.linkedin.com/jobs/search/?location=Mineiros%2C%20Goi%C3%A1s%2C%20Brasil",
-   "status": "ok",
-   "count": 22,
-   "error": null
+   "status": "erro",
+   "count": 0,
+   "error": "TypeError: exceptions must derive from BaseException"
   },
   {
    "name": "Gupy",
@@ -41,15 +41,15 @@
    "name": "Catho",
    "url": "https://www.catho.com.br/vagas/mineiros-go/",
    "status": "ok",
-   "count": 17,
+   "count": 16,
    "error": null
   },
   {
    "name": "Trabalha Brasil",
    "url": "https://www.trabalhabrasil.com.br/vagas-empregos-em/mineiros-go",
-   "status": "vazio",
+   "status": "erro",
    "count": 0,
-   "error": null
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.trabalhabrasil.com.br/vagas-de-emprego-em/mineiros-go"
   },
   {
    "name": "Empregos.com.br",
@@ -77,6 +77,94 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Inspetor De Manutenção",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-inspetor-manutencao-em-goias__12302385.aspx",
+   "posted": null,
+   "id": "6428509336d0",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12093718/vendedora-goiania-shopping-goianiago-exclusiva-para-pessoas-com-deficiencia-e-reabilitados-do-inss-em-goiania-go",
+   "posted": null,
+   "id": "aa1095a19253",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12093269/consultor-comercial-goianiago-em-goiania-go",
+   "posted": null,
+   "id": "b03455f858aa",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12092634/consultor-comercial-anapolisgo-em-anapolis-go",
+   "posted": null,
+   "id": "0cdf987966c4",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12092629/recepcionista-anapolisgo-em-anapolis-go",
+   "posted": null,
+   "id": "a87f876ab3b8",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12091947/estagio-administrativo-rh-goianiago-em-goiania-go",
+   "posted": null,
+   "id": "a45710573db2",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12091825/vendedor-atacadao-cidade-aparecida-de-goiania-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "d5e5a52779c8",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12091771/auxiliar-de-armazem-cidade-aparecida-de-goiania-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "767e06c86913",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
   {
    "title": "Cozinheiro I - 03261/2026",
    "company": "FIESC - Federação das Indústrias do Estado de Santa Catarina",
@@ -119,7 +207,7 @@
    "id": "13f17aab22cd",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -130,7 +218,7 @@
    "id": "e4dc3357481d",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -141,7 +229,7 @@
    "id": "270e20fdde94",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -152,7 +240,7 @@
    "id": "f414e4dc7f61",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -163,7 +251,7 @@
    "id": "004c30d83823",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Cozinheiro I - 03261/2026",
@@ -185,7 +273,7 @@
    "id": "aa7c243c8be6",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -196,7 +284,7 @@
    "id": "3b2bf7adb795",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -207,7 +295,7 @@
    "id": "f82f400b886a",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -218,7 +306,7 @@
    "id": "a2bb62244a1d",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -229,7 +317,7 @@
    "id": "fb35643cabe3",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -328,7 +416,7 @@
    "id": "14a0ef54afa4",
    "source": "InfoJobs",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Geração Safra",
@@ -339,7 +427,7 @@
    "id": "c15cbcc3a271",
    "source": "Catho",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -350,7 +438,7 @@
    "id": "8c7be09f781d",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -361,7 +449,7 @@
    "id": "27d9f2b2cfed",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -372,7 +460,7 @@
    "id": "4bbd47ee4bec",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -383,7 +471,7 @@
    "id": "780c32a439a3",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -394,7 +482,7 @@
    "id": "0f3000a84f86",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -581,7 +669,7 @@
    "id": "b01035089521",
    "source": "Catho",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -592,7 +680,7 @@
    "id": "bc19da972752",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -603,7 +691,7 @@
    "id": "d7b2c1d760e6",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -889,7 +977,7 @@
    "id": "453c3326c550",
    "source": "InfoJobs",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Vendedor Externo",
@@ -900,7 +988,7 @@
    "id": "f8f9c7b7c0a4",
    "source": "InfoJobs",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Vendedor Externo",
@@ -911,7 +999,7 @@
    "id": "1b1e6f093a63",
    "source": "Catho",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Gerente de Entregas e Estoque",
@@ -922,7 +1010,7 @@
    "id": "591aad1f8ea3",
    "source": "Catho",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Inspetor de Manutenção",
@@ -933,7 +1021,7 @@
    "id": "9ff1b044044d",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mecânico de cavalo",
@@ -944,7 +1032,7 @@
    "id": "1cedd7e5bfcb",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Menor Aprendiz/Estagiário Em Mineiros",
@@ -955,7 +1043,7 @@
    "id": "e5d61d4c6049",
    "source": "InfoJobs",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Representante Comercial Autônomo",
@@ -966,7 +1054,7 @@
    "id": "9d65b528d61f",
    "source": "Catho",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Menor Aprendiz/Estagiário em Mineiros",
@@ -977,7 +1065,7 @@
    "id": "0937ab2608a9",
    "source": "Catho",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Controlador(a) de Processo (2º Turno) - Mineiros GO",
@@ -1054,7 +1142,7 @@
    "id": "08d6e650e4e0",
    "source": "InfoJobs",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "ASSISTENTE DE LOJA - 1115 - 060202",
@@ -1164,7 +1252,7 @@
    "id": "b0189c7677b4",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "GERENTE DE RESTAURANTE - MINEIROS",
@@ -1175,7 +1263,7 @@
    "id": "54bfe45df802",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Operador De Escavadeira",
@@ -1186,7 +1274,7 @@
    "id": "58a86042c086",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Consultor(A) De Vendas PAP (Porta A Porta)",
@@ -1197,7 +1285,7 @@
    "id": "4815c1147a6a",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Auxiliar De Cozinha - Vaga Afirmativa Para Pessoas Com Deficiência/Reabilitados",
@@ -1208,7 +1296,7 @@
    "id": "2e699665c39b",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Supervisor De Manutenção - Caminhão",
@@ -1219,7 +1307,7 @@
    "id": "f2e71f319fce",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "FREELANCER DE ATENDIMENTO",
@@ -1230,7 +1318,7 @@
    "id": "6c8f375c4c82",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Inspetor De Manutenção - Automóveis",
@@ -1241,7 +1329,7 @@
    "id": "ac416feaab7c",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mecânico De Caminhões - Cavalo",
@@ -1252,7 +1340,7 @@
    "id": "7380642ca3f6",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Vendedor Externo de Seguros Agro",
@@ -1263,7 +1351,7 @@
    "id": "d7affe620425",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Gerente de restaurante mineiros",
@@ -1274,7 +1362,7 @@
    "id": "15acaf4165e0",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Vendedor",
@@ -1285,7 +1373,7 @@
    "id": "54250552cfe2",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Inspetor de Manutenção",
@@ -1296,7 +1384,7 @@
    "id": "385a551d91d8",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mecânico Automotivo",
@@ -1307,7 +1395,7 @@
    "id": "b245a64f1c16",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Representante Comercial Autônomo",
@@ -1318,7 +1406,7 @@
    "id": "86af36cd81c6",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Coordenador de Laboratório",
@@ -1329,7 +1417,7 @@
    "id": "49edf2617809",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Motorista - Hab B",
@@ -1340,7 +1428,7 @@
    "id": "3029d4c58004",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "title": "Mais detalhes",
@@ -1351,7 +1439,7 @@
    "id": "524af4ece920",
    "source": "Empregos.com.br",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   }
  ]
 }
