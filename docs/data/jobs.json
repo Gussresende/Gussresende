@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-13T21:14-03:00",
+ "updated_at": "2026-12-15T02:47-03:00",
  "city": "Mineiros - GO",
  "sources": [
   {
    "name": "LinkedIn",
    "url": "https://www.linkedin.com/jobs/search/?location=Mineiros%2C%20Goi%C3%A1s%2C%20Brasil",
-   "status": "ok",
-   "count": 21,
-   "error": null
+   "status": "erro",
+   "count": 0,
+   "error": "TypeError: exceptions must derive from BaseException"
   },
   {
    "name": "Gupy",
@@ -34,7 +34,7 @@
    "name": "InfoJobs",
    "url": "https://www.infojobs.com.br/vagas-de-emprego-mineiros-go.aspx",
    "status": "ok",
-   "count": 18,
+   "count": 20,
    "error": null
   },
   {
@@ -78,6 +78,149 @@
  ],
  "jobs": [
   {
+   "title": "EXECUTIVO SENIOR DE VENDAS | PREMIAÇÕES | Mineiros",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-executivo-senior-vendas-premiacoes-mineiros-em-goias__12305911.aspx",
+   "posted": null,
+   "id": "a365d0ffa6e8",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "MECÂNICO DE CAVALO",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-mecanico-cavalo-em-goias__12305096.aspx",
+   "posted": null,
+   "id": "e4142b7ba5a5",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "EXECUTIVO(A) DE VENDAS TRADE - GOIÁS/GO",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-executivoa-vendas-trade-goiasgo-em-goias__12304853.aspx",
+   "posted": null,
+   "id": "b954c8780fe1",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Executivo senior de vendas premiações mineiros",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.catho.com.br/vagas/executivo-senior-de-vendas-premiacoes-mineiros/39684834",
+   "posted": null,
+   "id": "67f318858942",
+   "source": "Catho",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12098672/gerente-de-loja-em-mineiros-go",
+   "posted": null,
+   "id": "5c9733341a7c",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12099059/vendedor-interno-pneu-agricola-go-em-goiania-go",
+   "posted": null,
+   "id": "12921184e43f",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12099053/vendedor-externo-go-em-goiania-go",
+   "posted": null,
+   "id": "095c84fd7eec",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12098916/gerente-de-negocios-pj-pf-agencia-pires-do-riogo-em-pires-do-rio-go",
+   "posted": null,
+   "id": "8154e1b4ece9",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12098717/representante-comercial-silvaniago-em-silvania-go",
+   "posted": null,
+   "id": "908f8f58164b",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12098682/68-vagas-agente-de-call-center-go-em-goiania-go",
+   "posted": null,
+   "id": "af117f63b708",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12097937/agente-atendimento-ii-aeroporto-de-goiania-go-em-goiania-go",
+   "posted": null,
+   "id": "7931410aa1c6",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12097114/vendedor-atacadao-cidade-aparecida-de-goiania-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "0643b023b777",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12097096/auxiliar-de-armazem-cidade-aparecida-de-goiania-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "64bb306d062c",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "title": "Mais detalhes",
    "company": "",
    "location": "Mineiros, GO",
@@ -86,7 +229,7 @@
    "id": "c48ac933ff11",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -97,7 +240,7 @@
    "id": "1c8692031e47",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -108,7 +251,7 @@
    "id": "7ed46fe33a62",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -119,7 +262,7 @@
    "id": "f8087ffc0878",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -130,7 +273,7 @@
    "id": "4c0e5175979d",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -251,7 +394,7 @@
    "id": "6428509336d0",
    "source": "InfoJobs",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -372,7 +515,7 @@
    "id": "13f17aab22cd",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -383,7 +526,7 @@
    "id": "e4dc3357481d",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -394,7 +537,7 @@
    "id": "270e20fdde94",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -405,7 +548,7 @@
    "id": "f414e4dc7f61",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -416,18 +559,7 @@
    "id": "004c30d83823",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Cozinheiro I - 03261/2026",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.catho.com.br/vagas/cozinheiro-i-032612026/39625499",
-   "posted": null,
-   "id": "c1d2510eab72",
-   "source": "Catho",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -474,105 +606,6 @@
    "last_seen": "2026-12-12"
   },
   {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12091316/auxiliar-de-armazem-cidade-aparecida-de-goiania-go-em-aparecida-de-goiania-go",
-   "posted": null,
-   "id": "fb35643cabe3",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12090511/auxiliar-de-estoque-pecas-loja-montividiugo-em--go",
-   "posted": null,
-   "id": "edaa4bffc923",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12090260/vendedor-externo-goias-velhogo-em-jussara-pr",
-   "posted": null,
-   "id": "632ee84ab07c",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12090259/vendedor-externo-goias-velhogo-em-abadia-de-goias-go",
-   "posted": null,
-   "id": "aeff92db6125",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12088776/operador-de-caixa-loja-paraunago-em--go",
-   "posted": null,
-   "id": "cd7a36684400",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12088094/eletricista-montador-de-paineis-eletricos-go-go-go-go-go-go-go-go-go-em-aparecida-de-goiania-go",
-   "posted": null,
-   "id": "a87d4e7a8ebb",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12088098/orcamentista-projetista-go-go-go-go-go-go-go-go-go-go-em-aparecida-de-goiania-go",
-   "posted": null,
-   "id": "2700c93fce32",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12088093/eletricista-de-rede-de-distribuicao-go-go-go-go-go-go-go-em-goiania-go",
-   "posted": null,
-   "id": "5731a4ace174",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Cozinheiro I - 03261/2026",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.infojobs.com.br/vaga-de-cozinheiro-i-032612026-em-goias__12295331.aspx",
-   "posted": null,
-   "id": "1c27fbde9745",
-   "source": "InfoJobs",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
-  },
-  {
    "title": "Geração Safra",
    "company": "",
    "location": "Mineiros, GO",
@@ -581,7 +614,7 @@
    "id": "14a0ef54afa4",
    "source": "InfoJobs",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Geração Safra",
@@ -592,7 +625,7 @@
    "id": "c15cbcc3a271",
    "source": "Catho",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -603,7 +636,7 @@
    "id": "8c7be09f781d",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -636,7 +669,7 @@
    "id": "780c32a439a3",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -647,7 +680,7 @@
    "id": "0f3000a84f86",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Consultor de vendas",
@@ -713,7 +746,7 @@
    "id": "bc19da972752",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -724,7 +757,7 @@
    "id": "d7b2c1d760e6",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Ajudante Geracao Frio - Mineiros - GO",
@@ -812,7 +845,7 @@
    "id": "453c3326c550",
    "source": "InfoJobs",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Vendedor Externo",
@@ -823,7 +856,7 @@
    "id": "f8f9c7b7c0a4",
    "source": "InfoJobs",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Vendedor Externo",
@@ -834,7 +867,7 @@
    "id": "1b1e6f093a63",
    "source": "Catho",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Gerente de Entregas e Estoque",
@@ -845,7 +878,7 @@
    "id": "591aad1f8ea3",
    "source": "Catho",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Inspetor de Manutenção",
@@ -856,7 +889,7 @@
    "id": "9ff1b044044d",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mecânico de cavalo",
@@ -867,7 +900,7 @@
    "id": "1cedd7e5bfcb",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Menor Aprendiz/Estagiário Em Mineiros",
@@ -878,7 +911,7 @@
    "id": "e5d61d4c6049",
    "source": "InfoJobs",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Representante Comercial Autônomo",
@@ -889,7 +922,7 @@
    "id": "9d65b528d61f",
    "source": "Catho",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Menor Aprendiz/Estagiário em Mineiros",
@@ -900,7 +933,7 @@
    "id": "0937ab2608a9",
    "source": "Catho",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "ELETRICISTA PL - AUTOMACAO AGR",
@@ -944,7 +977,7 @@
    "id": "08d6e650e4e0",
    "source": "InfoJobs",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Estagiario(a) Nivel Tecnico (Manutenção Mecânica) - Mineiros GO",
@@ -1010,7 +1043,7 @@
    "id": "b0189c7677b4",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "GERENTE DE RESTAURANTE - MINEIROS",
@@ -1021,7 +1054,7 @@
    "id": "54bfe45df802",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Operador De Escavadeira",
@@ -1032,7 +1065,7 @@
    "id": "58a86042c086",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Consultor(A) De Vendas PAP (Porta A Porta)",
@@ -1043,7 +1076,7 @@
    "id": "4815c1147a6a",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Auxiliar De Cozinha - Vaga Afirmativa Para Pessoas Com Deficiência/Reabilitados",
@@ -1054,7 +1087,7 @@
    "id": "2e699665c39b",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Supervisor De Manutenção - Caminhão",
@@ -1065,7 +1098,7 @@
    "id": "f2e71f319fce",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "FREELANCER DE ATENDIMENTO",
@@ -1079,28 +1112,6 @@
    "last_seen": "2026-12-13"
   },
   {
-   "title": "Inspetor De Manutenção - Automóveis",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.infojobs.com.br/vaga-de-inspetor-manutencao-automoveis-em-goias__12007587.aspx",
-   "posted": null,
-   "id": "ac416feaab7c",
-   "source": "InfoJobs",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-12-11"
-  },
-  {
-   "title": "Mecânico De Caminhões - Cavalo",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.infojobs.com.br/vaga-de-mecanico-caminhoes-cavalo-em-goias__12007548.aspx",
-   "posted": null,
-   "id": "7380642ca3f6",
-   "source": "InfoJobs",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-12-11"
-  },
-  {
    "title": "Vendedor Externo de Seguros Agro",
    "company": "",
    "location": "Mineiros, GO",
@@ -1109,7 +1120,7 @@
    "id": "d7affe620425",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Gerente de restaurante mineiros",
@@ -1120,7 +1131,7 @@
    "id": "15acaf4165e0",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Vendedor",
@@ -1131,7 +1142,7 @@
    "id": "54250552cfe2",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Inspetor de Manutenção",
@@ -1142,7 +1153,7 @@
    "id": "385a551d91d8",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mecânico Automotivo",
@@ -1153,7 +1164,7 @@
    "id": "b245a64f1c16",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Representante Comercial Autônomo",
@@ -1164,7 +1175,7 @@
    "id": "86af36cd81c6",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Coordenador de Laboratório",
@@ -1175,7 +1186,7 @@
    "id": "49edf2617809",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Motorista - Hab B",
@@ -1186,7 +1197,7 @@
    "id": "3029d4c58004",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "Mais detalhes",
@@ -1197,7 +1208,7 @@
    "id": "524af4ece920",
    "source": "Empregos.com.br",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   }
  ]
 }
