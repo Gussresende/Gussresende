@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-16T00:59-03:00",
+ "updated_at": "2026-12-16T16:13-03:00",
  "city": "Mineiros - GO",
  "sources": [
   {
    "name": "LinkedIn",
    "url": "https://www.linkedin.com/jobs/search/?location=Mineiros%2C%20Goi%C3%A1s%2C%20Brasil",
-   "status": "ok",
-   "count": 26,
-   "error": null
+   "status": "erro",
+   "count": 0,
+   "error": "TypeError: exceptions must derive from BaseException"
   },
   {
    "name": "Gupy",
@@ -140,6 +140,171 @@
    "posted": null,
    "id": "6273d4c62cee",
    "source": "InfoJobs",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Promotor De Merchandising - Repositor",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-promotor-merchandising-repositor-em-goias__12314555.aspx",
+   "posted": null,
+   "id": "c4b11242cb77",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Promotor De Merchandising - Repositor",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-promotor-merchandising-repositor-em-goias__12314540.aspx",
+   "posted": null,
+   "id": "3736c3b550a9",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "EXECUTIVO DE VENDAS TRADE - 5X2 | MINEIRO DE GO",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-executivo-vendas-trade-5x2-mineiro-go-em-goias__12312530.aspx",
+   "posted": null,
+   "id": "8d2c4d3dd79c",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Executivo de vendas trade 5x2 mineiro de go",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.catho.com.br/vagas/executivo-de-vendas-trade-5x2-mineiro-de-go/39714440",
+   "posted": null,
+   "id": "69848cb0f0ae",
+   "source": "Catho",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102899/auxiliar-de-logistica-goiania-go-em-goiania-go",
+   "posted": null,
+   "id": "aed2ec79f3f2",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102743/estagio-em-direito-civil-go-go-go-go-go-go-go-em-anapolis-go",
+   "posted": null,
+   "id": "1436af5be9de",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102741/auxiliar-de-projetos-engenharia-go-go-go-go-go-em-goiania-go",
+   "posted": null,
+   "id": "f8a258e175c6",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102742/eletricista-construcao-de-rede-go-go-go-go-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "a4171890ece3",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102739/auxiliar-comercial-go-go-go-em-goiania-go",
+   "posted": null,
+   "id": "832750c581f9",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102740/auxiliar-de-cozinha-cozinheira-go-go-go-go-go-go-go-go-go-go-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "a0d39f35e4b6",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12102744/tecnico-em-eletrotecnica-go-go-go-go-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "8e856e8125a3",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12101311/vendedor-goiania-go-em-goiania-go",
+   "posted": null,
+   "id": "eba50426f911",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12100425/promotor-de-vendas-aparecida-de-goianiago-em-aparecida-de-goiania-go",
+   "posted": null,
+   "id": "daae771cd4a5",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12099893/auxiliar-de-servicos-gerais-loja-iporago-em-ipora-go",
+   "posted": null,
+   "id": "f55632df8703",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12099815/auxiliar-de-servicos-gerais-expedicao-industria-palmeiras-de-goiasgo-em-palmeiras-de-goias-go",
+   "posted": null,
+   "id": "378f01e9297b",
+   "source": "Empregos.com.br",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
   },
@@ -1098,7 +1263,7 @@
    "id": "3029d4c58004",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Mais detalhes",
