@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-22T13:17-03:00",
+ "updated_at": "2026-12-23T13:04-03:00",
  "city": "Mineiros - GO",
  "sources": [
   {
    "name": "LinkedIn",
    "url": "https://www.linkedin.com/jobs/search/?location=Mineiros%2C%20Goi%C3%A1s%2C%20Brasil",
-   "status": "erro",
-   "count": 0,
-   "error": "TypeError: exceptions must derive from BaseException"
+   "status": "ok",
+   "count": 31,
+   "error": null
   },
   {
    "name": "Gupy",
@@ -34,7 +34,7 @@
    "name": "InfoJobs",
    "url": "https://www.infojobs.com.br/vagas-de-emprego-mineiros-go.aspx",
    "status": "ok",
-   "count": 17,
+   "count": 18,
    "error": null
   },
   {
@@ -78,6 +78,171 @@
  ],
  "jobs": [
   {
+   "title": "Motorista",
+   "company": "Expresso Itamarati",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/motorista-at-expresso-itamarati-4503588088",
+   "posted": "2026-12-23",
+   "id": "3b27b8329fe9",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "MECANICO SR - AUTOMOTIVO",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/mecanico-sr-automotivo-at-atvos-4505117500",
+   "posted": "2026-12-22",
+   "id": "558dec2717d7",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "CALDEIREIRO SR - INDUSTRIAL",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/caldeireiro-sr-industrial-at-atvos-4504854060",
+   "posted": "2026-12-21",
+   "id": "856b27922ec1",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Auxiliar de Limpeza",
+   "company": "Grupo Brasanitas",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/auxiliar-de-limpeza-at-grupo-brasanitas-4504592292",
+   "posted": "2026-12-21",
+   "id": "1f1dfbc0aee0",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "TECNICO SR - INSTRUMENTACAO",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/tecnico-sr-instrumentacao-at-atvos-4504836693",
+   "posted": "2026-12-21",
+   "id": "0cf25c745729",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Promotor Mercado - Mineiros-G0",
+   "company": "MBRF",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/promotor-mercado-mineiros-g0-at-mbrf-4505103376",
+   "posted": "2026-12-21",
+   "id": "09791e00584a",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "OPERADOR - CALDA PRONTA",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/operador-calda-pronta-at-atvos-4504839700",
+   "posted": "2026-12-21",
+   "id": "de1a8751a252",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "TECNICO SR - ELETRICA",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/tecnico-sr-eletrica-at-atvos-4504845575",
+   "posted": "2026-12-21",
+   "id": "323a1cb228c0",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "OPERADOR PL - MAQUINA AGRICOLA",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/operador-pl-maquina-agricola-at-atvos-4504855175",
+   "posted": "2026-12-21",
+   "id": "425287575ba5",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "OPERADOR SR - MAQUINA AGRICOLA",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/operador-sr-maquina-agricola-at-atvos-4504834816",
+   "posted": "2026-12-21",
+   "id": "538f2afedb48",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "ANALISTA DE EXCELÊNCIA OPERACIONAL",
+   "company": "Atvos",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/analista-de-excel%C3%AAncia-operacional-at-atvos-4504833897",
+   "posted": "2026-12-21",
+   "id": "cd242aaf44b0",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "EXECUTIVO DE VENDAS TRADE - 5x2 | MINEIRO DE GO",
+   "company": "AlmavivA Experience",
+   "location": "Mineiros, GO",
+   "url": "https://br.linkedin.com/jobs/view/executivo-de-vendas-trade-5x2-mineiro-de-go-at-almaviva-experience-4504830669",
+   "posted": "2026-12-21",
+   "id": "50658b8a43df",
+   "source": "LinkedIn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Oficial De Manutenção",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.infojobs.com.br/vaga-de-oficial-manutencao-em-goias__12328181.aspx",
+   "posted": null,
+   "id": "1f84c7688839",
+   "source": "InfoJobs",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12112897/rtv-agro-representante-tecnico-de-vendas-em-cristalina-go",
+   "posted": null,
+   "id": "d3d1e4bf3128",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "Mais detalhes",
+   "company": "",
+   "location": "Mineiros, GO",
+   "url": "https://www.empregos.com.br/vaga/12112976/churrasqueiro-decio-centralina-vaga-tambem-disponivel-para-pessoa-com-deficiencia-cezarinago-em-centralina-mg",
+   "posted": null,
+   "id": "c19d507947a8",
+   "source": "Empregos.com.br",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "title": "Mais detalhes",
    "company": "",
    "location": "Mineiros, GO",
@@ -86,7 +251,7 @@
    "id": "8cf81a4ee8d1",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -97,7 +262,7 @@
    "id": "f9595ae09592",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -108,7 +273,7 @@
    "id": "49dd13819042",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -119,7 +284,7 @@
    "id": "547049a509d9",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -130,7 +295,7 @@
    "id": "b505937e1c13",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -141,7 +306,7 @@
    "id": "549db2b2791b",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -152,7 +317,7 @@
    "id": "f2c4441936b0",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -163,7 +328,7 @@
    "id": "e7c9dc4b148c",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -174,7 +339,7 @@
    "id": "5dc5ab8d5ede",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO DE VENDAS TRADE - 5X2 | MINEIRO DE GO",
@@ -185,7 +350,7 @@
    "id": "9cb88a9fa90d",
    "source": "InfoJobs",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Executivo de vendas trade 5x2 mineiro de go",
@@ -196,7 +361,7 @@
    "id": "9fbaa3fce498",
    "source": "Catho",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -207,7 +372,7 @@
    "id": "3f482143a702",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Eletricista II - Mineiros - GO",
@@ -218,7 +383,7 @@
    "id": "53a441d9e409",
    "source": "LinkedIn",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -229,7 +394,7 @@
    "id": "fbb5a7575d2a",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -240,7 +405,7 @@
    "id": "6439b4f11d45",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "MOTORISTA - BORRACHEIRO",
@@ -251,18 +416,7 @@
    "id": "dac10413eb9d",
    "source": "LinkedIn",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "title": "Representante externo de vendas",
-   "company": "Grupo GSA Alimentos",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/representante-externo-de-vendas-at-gsa-group-4504325990",
-   "posted": "2026-12-19",
-   "id": "282f5e7bef2e",
-   "source": "LinkedIn",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "ANALISTA ADMINISTRACAO DE PESSOAL PL",
@@ -273,7 +427,7 @@
    "id": "23cf13917e53",
    "source": "LinkedIn",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "CALDEIREIRO SR - AUTOMOTIVO",
@@ -284,7 +438,7 @@
    "id": "9e174378e184",
    "source": "LinkedIn",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Classificador Cereais - Mineiros GO",
@@ -306,7 +460,7 @@
    "id": "c2f51b56a206",
    "source": "LinkedIn",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Auxiliar De Limpeza",
@@ -317,7 +471,7 @@
    "id": "4d3c1a0456e7",
    "source": "InfoJobs",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -328,7 +482,7 @@
    "id": "97dd38e9b463",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Eletricista II - (Fábrica de Ração) Mineiros - GO",
@@ -339,7 +493,7 @@
    "id": "7df9e57a3933",
    "source": "LinkedIn",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Operador Caldeira I - Mineiros - GO",
@@ -350,7 +504,7 @@
    "id": "42df09c4d71d",
    "source": "LinkedIn",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -394,7 +548,7 @@
    "id": "108879dd4f49",
    "source": "LinkedIn",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Promotor de Merchandising - Repositor",
@@ -405,18 +559,7 @@
    "id": "775369625283",
    "source": "Catho",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "title": "Estoquista",
-   "company": "Jobbol",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/estoquista-at-jobbol-4502763972",
-   "posted": "2026-12-15",
-   "id": "e54bd1bf5341",
-   "source": "LinkedIn",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Analista Garantia Qualidade JR- Mineiros - GO",
@@ -449,7 +592,7 @@
    "id": "3736c3b550a9",
    "source": "InfoJobs",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO DE VENDAS TRADE - 5X2 | MINEIRO DE GO",
@@ -573,17 +716,6 @@
    "last_seen": "2026-12-21"
   },
   {
-   "title": "Mais detalhes",
-   "company": "",
-   "location": "Mineiros, GO",
-   "url": "https://www.empregos.com.br/vaga/12099893/auxiliar-de-servicos-gerais-loja-iporago-em-ipora-go",
-   "posted": null,
-   "id": "f55632df8703",
-   "source": "Empregos.com.br",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-19"
-  },
-  {
    "title": "MECÂNICO DE CAVALO",
    "company": "",
    "location": "Mineiros, GO",
@@ -592,7 +724,7 @@
    "id": "e4142b7ba5a5",
    "source": "InfoJobs",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -603,7 +735,7 @@
    "id": "5c9733341a7c",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mecanico III - (Manutenção Frigorífico 3º turno) Mineiros - GO",
@@ -625,7 +757,7 @@
    "id": "c27a4da5efbc",
    "source": "LinkedIn",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Inspetor De Manutenção",
@@ -636,7 +768,7 @@
    "id": "6428509336d0",
    "source": "InfoJobs",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Lider Racoes - Mineiros - GO",
@@ -647,7 +779,7 @@
    "id": "315fd1d8c8cc",
    "source": "LinkedIn",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Manutentor Civil III (Granja de Suínos) - Mineiros - GO",
@@ -658,7 +790,7 @@
    "id": "8d0e8f2dcd21",
    "source": "LinkedIn",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -669,7 +801,7 @@
    "id": "13f17aab22cd",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -680,7 +812,7 @@
    "id": "e4dc3357481d",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -691,7 +823,7 @@
    "id": "270e20fdde94",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -702,7 +834,7 @@
    "id": "f414e4dc7f61",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -713,7 +845,7 @@
    "id": "004c30d83823",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Geração Safra",
@@ -724,7 +856,7 @@
    "id": "14a0ef54afa4",
    "source": "InfoJobs",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Geração Safra",
@@ -735,7 +867,7 @@
    "id": "c15cbcc3a271",
    "source": "Catho",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -757,7 +889,7 @@
    "id": "780c32a439a3",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -768,7 +900,7 @@
    "id": "0f3000a84f86",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Consultor de vendas",
@@ -780,17 +912,6 @@
    "source": "LinkedIn",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-20"
-  },
-  {
-   "title": "Mecanico III (Fábrica de Ração) - Mineiros - GO",
-   "company": "MBRF",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/mecanico-iii-f%C3%A1brica-de-ra%C3%A7%C3%A3o-mineiros-go-at-mbrf-4499279504",
-   "posted": "2026-12-07",
-   "id": "e54eed8c7ea9",
-   "source": "LinkedIn",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
   },
   {
    "title": "Representante Comercial",
@@ -812,7 +933,7 @@
    "id": "bc19da972752",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Ajudante Geracao Frio - Mineiros - GO",
@@ -823,7 +944,7 @@
    "id": "946a8bcec428",
    "source": "LinkedIn",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Operador(a) Caldeira II - Mineiros - GO",
@@ -834,7 +955,7 @@
    "id": "beaf93d1b5f6",
    "source": "LinkedIn",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "ANALISTA - COMUNICACAO",
@@ -845,7 +966,7 @@
    "id": "5fbb9d4c4177",
    "source": "LinkedIn",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Operador(a) Maquina Racoes I - (Fabrica de ração) - Mineiros GO",
@@ -856,7 +977,7 @@
    "id": "cc638c9ecac0",
    "source": "LinkedIn",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Jovem Aprendiz Administrativo - Mineiros GO",
@@ -867,18 +988,7 @@
    "id": "c7d054b473c5",
    "source": "LinkedIn",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "title": "Estagiario(a) Nivel Superior (Manutenção) - Mineiros - GO",
-   "company": "MBRF",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/estagiario-a-nivel-superior-manuten%C3%A7%C3%A3o-mineiros-go-at-mbrf-4481200304",
-   "posted": "2026-12-01",
-   "id": "128263840d1e",
-   "source": "LinkedIn",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Coordenador Comercial De Agronegócio",
@@ -889,7 +999,7 @@
    "id": "453c3326c550",
    "source": "InfoJobs",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Gerente de Entregas e Estoque",
@@ -900,7 +1010,7 @@
    "id": "591aad1f8ea3",
    "source": "Catho",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Inspetor de Manutenção",
@@ -911,7 +1021,7 @@
    "id": "9ff1b044044d",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mecânico de cavalo",
@@ -922,7 +1032,7 @@
    "id": "1cedd7e5bfcb",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Menor Aprendiz/Estagiário Em Mineiros",
@@ -933,7 +1043,7 @@
    "id": "e5d61d4c6049",
    "source": "InfoJobs",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Menor Aprendiz/Estagiário em Mineiros",
@@ -944,7 +1054,7 @@
    "id": "0937ab2608a9",
    "source": "Catho",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Operador(a) de Produção I - Mineiros GO",
@@ -955,18 +1065,7 @@
    "id": "6d7d87554dfd",
    "source": "LinkedIn",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "title": "Promotor de Vendas",
-   "company": "Jobbol",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/promotor-de-vendas-at-jobbol-4491586586",
-   "posted": "2026-11-17",
-   "id": "722bf088159f",
-   "source": "LinkedIn",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Gerente Geotecnia",
@@ -977,18 +1076,7 @@
    "id": "08d6e650e4e0",
    "source": "InfoJobs",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "title": "Estagiario(a) Nivel Tecnico (Manutenção Mecânica) - Mineiros GO",
-   "company": "MBRF",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/estagiario-a-nivel-tecnico-manuten%C3%A7%C3%A3o-mec%C3%A2nica-mineiros-go-at-mbrf-4448884372",
-   "posted": "2026-12-11",
-   "id": "a8a0811f74d6",
-   "source": "LinkedIn",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "ASSISTENTE DE LOJA - 1115 - 060202",
@@ -999,7 +1087,7 @@
    "id": "d22d64a63c81",
    "source": "LinkedIn",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Operador(a) de Produção I (Exclusiva para Pessoa com Deficiência - PcD) - Mineiros GO",
@@ -1010,7 +1098,7 @@
    "id": "ec92a6d29051",
    "source": "LinkedIn",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Planejador Manutencao II - Mineiros - GO",
@@ -1024,17 +1112,6 @@
    "last_seen": "2026-12-20"
   },
   {
-   "title": "Eletricista II (Fábrica de ração) - Mineiros GO",
-   "company": "MBRF",
-   "location": "Mineiros, GO",
-   "url": "https://br.linkedin.com/jobs/view/eletricista-ii-f%C3%A1brica-de-ra%C3%A7%C3%A3o-mineiros-go-at-mbrf-4488174946",
-   "posted": "2026-11-28",
-   "id": "5740a31a876a",
-   "source": "LinkedIn",
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-12-17"
-  },
-  {
    "title": "Promotor De Vendas - MINEIROS/GO",
    "company": "",
    "location": "Mineiros, GO",
@@ -1043,7 +1120,7 @@
    "id": "b0189c7677b4",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "GERENTE DE RESTAURANTE - MINEIROS",
@@ -1054,7 +1131,7 @@
    "id": "54bfe45df802",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Operador De Escavadeira",
@@ -1065,7 +1142,7 @@
    "id": "58a86042c086",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Vendedor Externo de Seguros Agro",
@@ -1076,7 +1153,7 @@
    "id": "d7affe620425",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Gerente de restaurante mineiros",
@@ -1087,7 +1164,7 @@
    "id": "15acaf4165e0",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Vendedor",
@@ -1109,7 +1186,7 @@
    "id": "86af36cd81c6",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Coordenador de Laboratório",
@@ -1120,7 +1197,7 @@
    "id": "49edf2617809",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Motorista - Hab B",
@@ -1131,7 +1208,7 @@
    "id": "3029d4c58004",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "Mais detalhes",
@@ -1142,7 +1219,7 @@
    "id": "524af4ece920",
    "source": "Empregos.com.br",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   }
  ]
 }
