@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T13:51-03:00",
+ "updated_at": "2027-01-01T13:58-03:00",
  "city": "Mineiros - GO",
  "sources": [
   {
@@ -49,7 +49,7 @@
    "url": "https://www.trabalhabrasil.com.br/vagas-empregos-em/mineiros-go",
    "status": "erro",
    "count": 0,
-   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.trabalhabrasil.com.br/vagas-empregos-em/mineiros-go"
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.trabalhabrasil.com.br/vagas-de-emprego-em/mineiros-go"
   },
   {
    "name": "Empregos.com.br",
@@ -86,7 +86,7 @@
    "id": "6baf57df5495",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -97,7 +97,7 @@
    "id": "000ba32ba2f8",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -108,7 +108,7 @@
    "id": "716316c735d8",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -119,7 +119,7 @@
    "id": "818ea456a472",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -130,7 +130,7 @@
    "id": "a058ed74d724",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -141,7 +141,7 @@
    "id": "7caf0c4df11c",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -152,7 +152,7 @@
    "id": "000f8c47cece",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -163,7 +163,7 @@
    "id": "8411aa9825a8",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -174,7 +174,7 @@
    "id": "bc3e13bcaa08",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -185,7 +185,7 @@
    "id": "3b2eb37f8935",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -196,7 +196,7 @@
    "id": "aa9c8889a88d",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -207,7 +207,7 @@
    "id": "dd10d5ea2500",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Eletricista II - ( Fabrica de Rações) Mineiros - GO",
@@ -581,7 +581,7 @@
    "id": "5e8928ca4e5a",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Motorista",
@@ -724,7 +724,7 @@
    "id": "1f84c7688839",
    "source": "InfoJobs",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -735,7 +735,7 @@
    "id": "d3d1e4bf3128",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "EXECUTIVO DE VENDAS TRADE - 5X2 | MINEIRO DE GO",
@@ -746,7 +746,7 @@
    "id": "9cb88a9fa90d",
    "source": "InfoJobs",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Executivo de vendas trade 5x2 mineiro de go",
@@ -757,7 +757,7 @@
    "id": "9fbaa3fce498",
    "source": "Catho",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Eletricista II - Mineiros - GO",
@@ -779,7 +779,7 @@
    "id": "fbb5a7575d2a",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "MOTORISTA - BORRACHEIRO",
@@ -834,7 +834,7 @@
    "id": "4d3c1a0456e7",
    "source": "InfoJobs",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Eletricista II - (Fábrica de Ração) Mineiros - GO",
@@ -878,7 +878,7 @@
    "id": "69848cb0f0ae",
    "source": "Catho",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "MECÂNICO DE CAVALO",
@@ -900,7 +900,7 @@
    "id": "5c9733341a7c",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Inspetor De Manutenção",
@@ -944,7 +944,7 @@
    "id": "13f17aab22cd",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -955,7 +955,7 @@
    "id": "270e20fdde94",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -966,7 +966,7 @@
    "id": "f414e4dc7f61",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "EXECUTIVO(A) DE VENDAS",
@@ -977,7 +977,7 @@
    "id": "004c30d83823",
    "source": "InfoJobs",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Geração Safra",
@@ -988,7 +988,7 @@
    "id": "14a0ef54afa4",
    "source": "InfoJobs",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Geração Safra",
@@ -999,7 +999,7 @@
    "id": "c15cbcc3a271",
    "source": "Catho",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -1010,7 +1010,7 @@
    "id": "780c32a439a3",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -1021,7 +1021,7 @@
    "id": "0f3000a84f86",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -1032,7 +1032,7 @@
    "id": "bc19da972752",
    "source": "Empregos.com.br",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Operador(a) Caldeira II - Mineiros - GO",
@@ -1076,7 +1076,7 @@
    "id": "453c3326c550",
    "source": "InfoJobs",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Gerente de Entregas e Estoque",
@@ -1087,7 +1087,7 @@
    "id": "591aad1f8ea3",
    "source": "Catho",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Inspetor de Manutenção",
@@ -1098,7 +1098,7 @@
    "id": "9ff1b044044d",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mecânico de cavalo",
@@ -1109,7 +1109,7 @@
    "id": "1cedd7e5bfcb",
    "source": "Catho",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Menor Aprendiz/Estagiário Em Mineiros",
@@ -1120,7 +1120,7 @@
    "id": "e5d61d4c6049",
    "source": "InfoJobs",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Menor Aprendiz/Estagiário em Mineiros",
@@ -1131,7 +1131,7 @@
    "id": "0937ab2608a9",
    "source": "Catho",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Operador(a) de Produção I - Mineiros GO",
@@ -1153,7 +1153,7 @@
    "id": "08d6e650e4e0",
    "source": "InfoJobs",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "ASSISTENTE DE LOJA - 1115 - 060202",
@@ -1186,7 +1186,7 @@
    "id": "b0189c7677b4",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "GERENTE DE RESTAURANTE - MINEIROS",
@@ -1197,7 +1197,7 @@
    "id": "54bfe45df802",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Operador De Escavadeira",
@@ -1208,7 +1208,7 @@
    "id": "58a86042c086",
    "source": "InfoJobs",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Vendedor Externo de Seguros Agro",
@@ -1219,7 +1219,7 @@
    "id": "d7affe620425",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Gerente de restaurante mineiros",
@@ -1230,7 +1230,7 @@
    "id": "15acaf4165e0",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Representante Comercial Autônomo",
@@ -1241,7 +1241,7 @@
    "id": "86af36cd81c6",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Coordenador de Laboratório",
@@ -1252,7 +1252,7 @@
    "id": "49edf2617809",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Motorista - Hab B",
@@ -1263,7 +1263,7 @@
    "id": "3029d4c58004",
    "source": "Catho",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Mais detalhes",
@@ -1274,7 +1274,7 @@
    "id": "524af4ece920",
    "source": "Empregos.com.br",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   }
  ]
 }
